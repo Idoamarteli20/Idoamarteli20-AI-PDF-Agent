@@ -1,0 +1,32 @@
+#Used to interact with local language models hosted via the Ollama platform.
+ollama
+
+#Lightweight web framework used to build the REST API.
+Flask
+
+#Provides Swagger UI integration for Flask, enabling interactive API documentation.
+flasgger
+
+#Vector database for storing and retrieving high-dimensional embeddings (e.g., for similarity search).
+chromadb
+
+#Framework for building applications that combine language models with external data or logic.
+langchain
+
+#Community-contributed integrations for LangChain, enabling more tools and data sources.
+langchain-community
+
+#Parses and structures raw documents (PDFs, HTML, etc.) into clean text segments.
+unstructured
+
+#Provides machine learning-based inference capabilities to enhance document parsing quality.
+unstructured_inference
+
+#Installs all optional dependencies needed to process many document formats (e.g., PDFs, images).
+unstructured[all-docs]
+
+#LangChain integration for using Ollama-hosted models as LLM or embedding providers.
+langchain-ollama
+
+#Python driver for interacting with MongoDB databases.
+pymongo
