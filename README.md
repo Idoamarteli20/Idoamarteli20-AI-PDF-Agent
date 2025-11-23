@@ -42,13 +42,13 @@ Start the project:
 1. Run the Docker Compose setup to start all services: Flask, MongoDB, MongoExpress, ChromaDB, and Ollama.
 2. Upload PDF documents:
 
-* Send a POST request to http://localhost:5000/upload.
+* Send a POST request to http://localhost:5000/apidocs.
 * Upload one or multiple PDF research papers.
 * The server will process the PDF, extract text, chunk it, and save embeddings.
 
 3. Ask questions:
 
-* Send a POST request to http://localhost:5000/query
+* Send a POST request http://localhost:5000/apidocs.
 * Use application/x-www-form-urlencoded content type with a query field containing your question text.
 * The system searches relevant document chunks and returns an answer referencing the source files.
 
@@ -62,4 +62,5 @@ Backend extracts and stores text chunks
 User asks: "What is the revenue mentioned in the report?"
 System finds relevant chunks, builds a prompt, and gets an answer from Ollama
 Response is returned along with the file name as source
+
 
